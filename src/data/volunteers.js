@@ -13,6 +13,10 @@ window.PATHWAYS_DATA.volunteers = [
         "deadline": "March 1st",
         "acceptance_rate": "Competitive (Approx. 15%)",
         "eligibility": "High school students aged 15-18",
+        "hours_required": "100 hours minimum over summer",
+        "commitment": "4-6 hours/week for 10 weeks",
+        "how_to_apply": "Online application + interview required",
+        "requirements": "Immunization records, background check, orientation attendance",
         "details": "Volunteers assist with patient transport, wayfinding, and providing comfort items to patients and families. It offers a unique behind-the-scenes look at the hospital environment."
       }
     ]
@@ -30,6 +34,10 @@ window.PATHWAYS_DATA.volunteers = [
         "deadline": "Rolling",
         "acceptance_rate": "High",
         "eligibility": "Ages 13-17",
+        "hours_required": "Flexible (minimum 2 hours/session)",
+        "commitment": "Weekly or bi-weekly shifts available",
+        "how_to_apply": "In-person registration at any branch",
+        "requirements": "Parent/guardian signature, brief orientation",
         "details": "Help organize books, assist with children's programs, and support library events. Ideal for students who love literature and community service."
       }
     ]
@@ -47,6 +55,10 @@ window.PATHWAYS_DATA.volunteers = [
         "deadline": "Rolling",
         "acceptance_rate": "High",
         "eligibility": "Ages 12+ (12-15 with adult)",
+        "hours_required": "2-4 hours per session",
+        "commitment": "One-time or recurring sessions available",
+        "how_to_apply": "Sign up online via VolunteerHub",
+        "requirements": "Closed-toe shoes, waiver signed (parent for minors)",
         "details": "Sort and pack food for distribution to families in need. A hands-on way to fight hunger in the community."
       }
     ]
@@ -64,6 +76,10 @@ window.PATHWAYS_DATA.volunteers = [
         "deadline": "February 15th",
         "acceptance_rate": "Moderate",
         "eligibility": "Ages 14-18",
+        "hours_required": "60 hours over summer",
+        "commitment": "8-hour shifts, 2 days/week minimum",
+        "how_to_apply": "Online application + group interview",
+        "requirements": "Training sessions required, uniform provided",
         "details": "Educate guests about animals, assist with special events, and support conservation efforts."
       }
     ]
@@ -81,6 +97,10 @@ window.PATHWAYS_DATA.volunteers = [
         "deadline": "Rolling",
         "acceptance_rate": "High",
         "eligibility": "Ages 7+ (7-15 with adult)",
+        "hours_required": "2-3 hours per session",
+        "commitment": "Drop-in or scheduled shifts",
+        "how_to_apply": "Online signup through website",
+        "requirements": "Waiver required, comfortable clothing recommended",
         "details": "Sort and pack food for distribution. Opportunities include produce rescue and mobile market assistance."
       }
     ]

@@ -161,6 +161,14 @@ function renderDetail(sectionId, itemId) {
               <span>👥 Acceptance: ${opp.acceptance_rate}</span>
               <span>🎓 Eligibility: ${opp.eligibility}</span>
             </div>
+            <div class="opp-signup-details">
+              ${opp.hours_required ? `<div class="signup-item"><strong>⏱️ Hours Required:</strong> ${opp.hours_required}</div>` : ''}
+              ${opp.duration ? `<div class="signup-item"><strong>⏱️ Duration:</strong> ${opp.duration}</div>` : ''}
+              ${opp.commitment ? `<div class="signup-item"><strong>📋 Commitment:</strong> ${opp.commitment}</div>` : ''}
+              ${opp.cost ? `<div class="signup-item"><strong>💰 Cost:</strong> ${opp.cost}</div>` : ''}
+              <div class="signup-item"><strong>📝 How to Apply:</strong> ${opp.how_to_apply}</div>
+              <div class="signup-item"><strong>✅ Requirements:</strong> ${opp.requirements}</div>
+            </div>
             <p class="opp-details">${opp.details}</p>
           </div>
         `).join('')}

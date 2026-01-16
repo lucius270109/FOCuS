@@ -367,6 +367,36 @@ body[data-active="culture"] .main-nav button.active {
     font-weight: 500;
 }
 
+/* Signup Details Section */
+.opp-signup-details {
+    background: rgba(16, 185, 129, 0.05);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-radius: 10px;
+    padding: var(--spacing-md);
+    margin: var(--spacing-md) 0;
+}
+
+.signup-item {
+    padding: 6px 0;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.08);
+}
+
+.signup-item:last-child {
+    border-bottom: none;
+}
+
+.signup-item strong {
+    color: var(--text-primary);
+}
+
+/* Summer program signup details */
+body[data-active="summer"] .opp-signup-details {
+    background: rgba(245, 158, 11, 0.05);
+    border-color: rgba(245, 158, 11, 0.2);
+}
+
 /* Article Styles */
 .long-form-article .category-badge {
     background: var(--accent-stem);
