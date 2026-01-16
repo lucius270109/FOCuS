@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pathways: Opportunities & Insights</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css">
+    <!-- Data Scripts (Loaded before main) -->
+    <script src="./src/data/volunteers.js"></script>
+    <script src="./src/data/summer.js"></script>
+    <script src="./src/data/stem.js"></script>
+    <script src="./src/data/culture.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <header class="main-header">
+            <div class="logo">
+                <h1>Pathways</h1>
+            </div>
+            <nav class="main-nav">
+                <ul id="nav-list">
+                    <li><button data-section="volunteers" class="active">Volunteer</button></li>
+                    <li><button data-section="summer">Summer Programs</button></li>
+                    <li><button data-section="stem">STEM Careers</button></li>
+                    <li><button data-section="culture">Culture</button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="content-area">
+            <!-- Dynamic Content Will Be Loaded Here -->
+            <div class="loading">Loading content...</div>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 Pathways. Designed for curious minds.</p>
+        </footer>
+    </div>
+    <script src="./src/main.js"></script>
+</body>
+
+</html>
